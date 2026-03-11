@@ -1,0 +1,26 @@
+:root {
+  /* Цвета */
+  --color-bg: #e8e8e8;
+  --color-surface: #ffffff;
+  --color-primary: #c8956a;
+  --color-primary-hover: #b8845a;
+  --color-danger: #c0392b;
+  --color-text: #2d2d2d;
+  --color-text-muted: #aaaaaa;
+  --color-border: #d5d5d5;
+  --color-shadow: rgba(0, 0, 0, 0.10);
+
+  /* Шрифты */
+  --font-family: 'Segoe UI', Arial, sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 18px;
+
+  /* Прочее */
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --shadow-card: 0 2px 16px var(--color-shadow);
+}
